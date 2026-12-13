@@ -6,7 +6,7 @@ header,.hero,nav,header .wrap,.links,a,footer{display:flex;align-items:center}
 header .wrap,footer,.hero{justify-content:space-between}
 header{border-bottom:1px solid var(--rule);background:#fafbf8}
 header .wrap{height:80px}
-nav{gap:clamp(16px,2.4vw,36px);font-size:14px}
+nav{gap:clamp(16px,2vw,36px);font-size:14px}
 a{color:var(--green);text-decoration:none;gap:8px;width:fit-content;font-weight:550}
 a:hover{text-decoration:underline;text-underline-offset:5px}
 nav a,h3 a,.logo{color:inherit}
@@ -42,13 +42,13 @@ article{display:grid;grid-template-columns:190px 1fr;gap:20px;border-top:1px sol
 small{font-size:14px;font-weight:600;color:var(--green);padding-top:3px}
 .paper small{font:24px Georgia;padding:0}
 h3{font-size:19px;line-height:1.4;letter-spacing:-.02em;font-weight:600}
-.paper h3 a{font:normal 25px/1.25 Georgia;letter-spacing:-.018em}
+.paper h3 a{display:inline;font:normal 25px/1.25 Georgia;letter-spacing:-.018em}
 article p{font-size:15px;margin-top:5px}
 .journal{color:var(--green)}
 aside a{border:1px solid #c5dad4;border-radius:6px;padding:5px 15px;margin:0 0 8px auto;font-size:14px}
 aside a:hover{background:#eef7f3}
 footer.wrap{margin-top:60px;padding:32px 0;border-top:1px solid var(--rule);font-size:14px}
-@media(max-width:900px){
+@media(max-width:950px){
 header .wrap{height:auto;flex-wrap:wrap;padding:15px 0}
 nav{order:3;width:100%;justify-content:space-between;overflow:auto;padding-top:12px}
 .hero{padding:54px 0;gap:4%}
